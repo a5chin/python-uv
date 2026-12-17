@@ -29,9 +29,9 @@ categories:
     when:
       label: "patch"
 
-change-template: "- $TITLE @$AUTHOR (#$NUMBER)"
+change-template: "- $CHANGE_TITLE ($CHANGE_REFERENCE) $CHANGE_AUTHORS"
 
-change-title-escapes: '\<*_&' # You can add # and @ to disable mentions, and add ` to disable code blocks.
+change-title-escapes: '\<*_&'
 
 template: |
   ## Changes
